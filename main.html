@@ -1,16 +1,57 @@
 <!DOCTYPE html>
-
-<html>
-
+<html lang="en">
 <head>
-	<link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8">
+  <title>Animal Photos</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f0f0f0;
+      margin: 0;
+      padding: 0;
+    }
+    #animal-photos {
+      max-width: 1000px;
+      margin: 20px auto;
+      padding: 20px;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    #photo-heading {
+      font-size: 2em;
+      margin-bottom: 20px;
+      color: #333;
+    }
+    .animal-img {
+      width: 250px;
+      height: 175px;
+      object-fit: cover;
+      margin: 10px;
+      border-radius: 8px;
+      border: 2px solid #ccc;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .animal-img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 5px 12px rgba(0,0,0,0.2);
+    }
+  </style>
 </head>
-
 <body>
-	<!-- the entire body must be written by student -->
-    <script type="text/javascript" src="./script.js">
-</script>
+  <div id="animal-photos">
+    <h1 id="photo-heading">Animal Photos</h1>
 
+    
+    <!-- New Unsplash images -->
+    <img src="https://images.unsplash.com/photo-1579546929518-9e396f3cc809?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60" alt="Gorilla close-up, thoughtful expression" class="animal-img">
+    <img src="https://images.unsplash.com/photo-1552410260-5ba0aee60e07?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60" alt="Tiger walking in grass" class="animal-img">
+    <img src="https://images.unsplash.com/photo-1595433707805-41ac5b766be2?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60" alt="Polar bear in snow" class="animal-img">
+    <img src="https://images.unsplash.com/photo-1549644517-3f4a9b0c2edb?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60" alt="Lion looking into distance" class="animal-img">
+    <img src="https://images.unsplash.com/photo-1518791841217-8f162f1e1131?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60" alt="Elephant at sunset" class="animal-img">
+    <img src="https://images.unsplash.com/photo-1501706362039-c6e809f08f4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60" alt="Wolf howling at dusk" class="animal-img">
+
+  </div>
 </body>
-
 </html>
